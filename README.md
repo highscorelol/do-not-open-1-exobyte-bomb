@@ -1,2 +1,2 @@
 # do-not-open-1-exobyte-bomb
-my "homemade" mr. larper ahh 1 exobyte zip bomb. idk if it works. dont open it if it works 😭🥀
+if this works (prb not) do not open, EVEN AS A JOKE. if it works your system is FRYED. i am a ass coder tho. if it works tell me. 
