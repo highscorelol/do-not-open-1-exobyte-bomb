@@ -1,0 +1,6 @@
+mkdir demo
+python3 - <<'PY'
+from pathlib import Path
+Path("demo/data.txt").write_bytes(b"0" * 1000000000 * 1000000000)
+PY
+zip -r safe-demo.zip demo
